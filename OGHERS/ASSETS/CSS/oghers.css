@@ -1,0 +1,296 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+    border: 1px solid #000;
+    padding: 40px var(--boxed-horizontal-padding) 64px var(--boxed-horizontal-padding);
+    font-family: var(--font-secondario);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+}
+
+#logo h1 a {
+    font-size: 60px;
+    line-height: 72px;
+    text-decoration: none;
+    color: #000;
+}
+
+#logo span {
+    font-family: var(--font-principale);
+    line-height: 29px;
+}
+
+#menu ul {
+    list-style-type: none; /* tolgo i pallini alla lista puntata*/ 
+    display: flex;
+    gap: 16px;
+}
+
+#menu ul li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#icone {
+    display: flex;
+    gap: 8px;
+}
+
+#icone a{
+    background: var(--gradient-bkg);
+    border-radius: 50%;
+    text-decoration: none;
+    color: #fff;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    padding: 0 var(--boxed-horizontal-padding);
+}
+
+/* EVIDENZA SECTION ******** */
+#evidenzaSection { 
+    /* border: 1px solid black; */
+    background-color: var(--background--color_secondary);
+    padding: 20px;
+    border-radius: 10px;
+   -webkit-box-shadow: 0 3px 12px -1px rgba(7, 10, 25, 0.2),
+        0 22px 27px -20px rgba(7, 10, 25, 0.2);
+    box-shadow: 0 3px 12px -1px rgba(7, 10, 25, 0.2),
+        0 22px 27px -20px rgba(7, 10, 25, 0.2);  
+}
+
+#evidenzaSection p {
+    font-family: var(--font-secondario);
+    font-size: 20px;
+    font-weight: 700;
+    padding: 5px 0;
+    position: relative; /*  serve per il position absolute della righetta colorata #evidenzaSection p::after*/
+}
+
+#evidenzaSection p::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 3px;
+    width: 80px;
+    height: 3px;
+    background: var(--gradient-bkg);
+}
+
+#evidenzaSection h2 {
+    font-family: var(--font-secondario);
+    font-size: 20px;
+    padding: 5px 0; 
+}
+
+#anteprimaSection {
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    color: #fff;
+}
+
+#anteprimaSection article {
+    border: 1px solid black;
+    flex-basis: 24%;
+    height: 200px;
+    border-radius: 10px;
+    padding: 20px;
+    /* spingo h2 e h3 verso i l basso */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start; /* senza questa proprietà il backgroun prendeva tutta la larghezza dell'article eprchè di defaultalign-items è stretch*/
+    gap: 15px;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    position: relative; /* *serve per il position absolute dell'overlay */
+}
+
+/* realizzazione di un overlay */
+#anteprimaSection Article::before {
+    content:'';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    top: 0px;
+    left: 0;
+    /* width e height al 100% sostituiscono righte  bottom a 0 */
+    /* width: 100%;
+    height: 100%; */
+    background: linear-gradient(to bottom, /* rgba(0, 0, 0, 1) 0%, */ rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 1) 100%);
+    opacity: 0.5;
+    border-radius: 10px;
+}
+
+.categoria {
+    font-family: var(--font-principale);
+    font-size: 14px;
+    background: var(--gradient-bkg);
+    padding: 4px 8px;
+    border-radius: 5px;
+}
+
+#anteprimaSection Article h3 {
+    font-family: var(--font-secondario);
+    font-size: 18px;
+    z-index: 10;
+}
+
+#primo {
+    background-image: url(../MEDIA/integratori-per-il-benessere-quotidiano.webp);
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+
+#secondo {
+    background-image: url(../MEDIA/Centered_Star_Anise_Blog_Image.jpg);
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+
+#terzo {
+    background-image: url(../MEDIA/pilates-per-principianti.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#quarto {
+    background-image: url(../MEDIA/A_close-up_of_fresh_mint_leaves_beside_a_steaming_.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* ************* FOOTER *************** */
+    
+    footer {
+        height: 200px;
+        /* border: 1px solid black; */
+        margin-top: 250px;
+    }
+
+    #topFooter {
+        background-color: #121415;
+        height:130px;
+    }
+
+    #logoFooter {
+        padding-top: 20px;
+        margin-left: 150px;
+    }
+
+    #logoFooter a {
+        color: #fff;
+        font-family: var(--font-secondario);
+        font-size: 30px;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+    #descriptionFooter {
+        color: #fff;
+        font-family: var(--font-principale);
+        font-size: 16px;
+    }
+
+    #lowFooter {
+        background-color: #000;
+        height: 70px;
+        /* padding-left: 150px;
+        padding-right: 120px;  */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        /* border: 2px solid yellow; */
+    }
+
+    #copyrightText {
+        /* border: 2px solid red; */
+        color: #bbb;
+        font-family: var(--font-principale);
+        font-size: 16px;
+        font-weight: 400;
+        opacity:80;
+        margin-left:150px  
+    }
+    
+    #navFooter {
+        /* border: 2px solid green; */
+        margin-right: 150px;
+    }
+
+
+    #copyrightText a {
+        color: #bbb;
+        text-decoration: none;
+        padding-top: 20px;
+        padding-bottom: 20px;  
+    }
+
+    #navFooter ul {
+        list-style-type: none;
+        display: flex;
+        gap: 15px;
+    } 
+
+    #navFooter ul li a {
+        display: block;
+        text-decoration: none;
+        color: #bbb;
+        font-family:var(--font-principale);
+        font-size: 16px; 
+    }
+
+    #iconaFooter {
+    background: var(--gradient-bkg);
+    border-radius: 50%;
+    text-decoration: none;
+    color: #fff;
+    width: 45px;
+    height: 45px;
+    }
+
+
+
+
+
+:root{
+    --font-secondario:"Josefin Sans", sans serif;
+    --font-principale:"Rubik", sans serif;
+    --gradient-bkg: linear-gradient(90deg, #89216b 0%, #da4453 100%);
+    --boxed-horizontal-padding: 20%;    
+    --background--color_secondary: #fffaf4;
+}
+
+
+#footerFinto {
+
+    border: 1px solid red;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
