@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-size: 18px; /*font-size a cui fanno riferimento i rem*/
+}
+
+#container1 {
+    font-size: 30px;
+    border: 2px solid red;
+    
+    /* padding: 1.5em; Si riferisce al font-size del contenitore padre = 30px */
+    /* padding: 1.5rem;  si riferisce al font-size di default (se non specificato altrimenti 16px)*/
+}
+#superInnerSection {
+  border: 2px solid rgb(77, 0, 136);
+  font-size: 20px;
+  padding: 2em;
+  
+}

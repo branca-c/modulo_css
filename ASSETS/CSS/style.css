@@ -1,0 +1,73 @@
+h1,
+h2,
+h3 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h1 {
+    color: red;
+    text-align: center;
+}
+
+h2 {
+    color: purple;
+}
+
+img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+p {
+    background-color: lightpink;
+}
+
+section p {
+    /*tutti i p discendenti di una qualsiasi  section avranno lo sfondo azzurro */
+    background-color: lightskyblue;
+}
+
+section>p {
+    /*tutti i p figli diretti di section  */
+    background-color: lightgray;
+}
+
+h2#secondoP {
+    /* seleziona tutti gli h2 che hanno l'id=secondoP (come sotto ma più specifico) */
+    color: fuchsia;
+}
+
+#secondoP {
+    /* #seleziona per id */
+    color: green;
+}
+
+.bordato {
+    border: 5px solid yellow;
+}
+
+.rounded20 {
+    border-radius: 20px;
+}
+
+input:focus{
+    background-color: lightgray;
+}
+
+/* selezionare per attributo con le parentesi quadre [], si vede quando si prende il focus del campo*/
+[type='email'] {
+    outline-color: lightblue; 
+}
+
+.bordato{
+    border: 5px solid yellow;
+}
+
+h1.bordato:hover{
+    border-color: purple;
+}
+
+.bordato:hover { /* :hover è una pseudoclasse, le cui regole vengono applicate solo quando il mouse passa sull'elemento che risponde al criterio selezionato*/
+    border-color: red;
+}
+

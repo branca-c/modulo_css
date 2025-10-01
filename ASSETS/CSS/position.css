@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+.quadrato {
+    border: 1px solid #000;
+    height: 100px;
+    width: 100px;;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#box1 {
+    background-color: red;
+}
+
+#box2 { 
+    background-color: green;
+    position: relative; /* relativo alla posizioen naturale dell'elemente all'interno del flusso del documento */
+    top: 50px;
+    left: 50px;
+    z-index: -10;
+}
+
+#absoluteAssist {
+    border: 1px  solid #000;
+    height: 150px;
+    position: relative; /* serve per far funzionareil position absolute del box3 che altrimenti si posizionerebbe relativamente al viewport */
+
+}
+
+#box3 {
+    background-color:yellow;
+    /* z-index: -25; non ha effetto perché fintanto che l'elemento ha position static */
+    position: absolute; /* esce dal flusso e si posiziona rispetto al primo antenato posizionato oppure se non c'è rispetto al viewport*/
+    top: 30px;
+    left: 100px;
+    z-index: ;
+
+}
+
+#box4 {
+    background-color: blue;
+    position: fixed;
+    top: 10px;
+    left: 200px;
+    width: 200px;
+}
+
+#box5 {
+    background-color: pink;
+    position: sticky; /* posizionato in modo relativo fino a quando non raggiunge i 40px dal top*/
+    top: 40px;
+}

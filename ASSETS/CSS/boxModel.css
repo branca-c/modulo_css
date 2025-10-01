@@ -1,0 +1,66 @@
+#container1{
+    border: 1px solid #000;
+    text-align: center;
+    
+    /* PADDING */
+    /* sintassi esplosa */
+    padding-top:20px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    /* sintassi shorthand top/bottom  right/left */
+    padding: 20px 50px;
+
+    /* sintassi shorthand top right bottom left */
+    padding: 20px 50px 0 50px;
+
+    /* sintassi unico valore */
+    padding: 100px;
+
+    /* MARGIN */
+    /* Vale la stessa sintassi usata per il padding */
+    margin-bottom: 100px;
+    margin: 100px;
+    margin: 50px 20px 100px 80px;
+    margin: 50px 100px
+}
+
+#container1 span{
+    text-align: center;
+}
+
+#container1 p{
+    border: 1px solid #000;
+    text-align: start;
+    padding: 10px;
+    text-align: start;
+    background-color: coral;
+}
+
+#containerCb{
+    border: 1px solid #000;
+    text-align: center;
+    padding: 50px;
+}
+
+/* bd è lo shortcut di border, digitandolo di default uscirà border: 1px solid #000 */
+
+#containerCb,
+#containerBb {
+   border: 1px solid #000;
+   text-align: center;
+   padding: 50px;
+   /* width: 400px; */
+}
+
+#containerCb img,
+#containerBb img{
+    width: 300px;
+}
+
+#containerBb {
+    /* l'unica differenza rispetto al contenitore #containerCb è la proprietà box-sizing. Se = content-box il padding ed il border vengono aggiuti alle dimensioni del contenuto. Se = border-box le dimensioni dell'elemento rimangono fisse e viene compresso il contenuto.
+    N.B. questa differenza si ha solo perché è stata settata la larghezza a 400px */
+    box-sizing: border-box;
+    box-sizing: border-box;
+}
